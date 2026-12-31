@@ -53,7 +53,7 @@ const V=(x,y,z)=>new T.Vector3(x,y,z),ST=[[0,V(5.6,4.7,8.2),V(0,1.75,0)],[2,V(-1
 const xi=i=>X0+DX*i,q=V(),l=V();let W=0,H=0,p=0,want=0;
 function pose(p,t){
  let n=0;while(n<ST.length-2&&p>=ST[n+1][0])n++;const A=ST[n],B=ST[n+1],k=ss((p-A[0])/(B[0]-A[0]));q.lerpVectors(A[1],B[1],k);l.lerpVectors(A[2],B[2],k);
- const wide=W/H,far=wide<1?mix(1.62,1.25,cl((wide-.45)/.55)):wide<1.5?1.12:1;q.sub(l).multiplyScalar(far*(wide<1?mix(1.22,1,cl(p)):1)).add(l);q.y+=Math.sin(Math.PI*k)*.7;q.x+=Math.sin(t*.35)*.05;q.y+=Math.sin(t*.5)*.03;C.position.copy(q);C.lookAt(l);
+ const wide=W/H,far=wide<1?mix(1.62,1.55,cl((wide-.45)/.55)):wide<1.5?1.12:1;q.sub(l).multiplyScalar(far*(wide<1?mix(1.22,1,cl(p)):1)).add(l);q.y+=Math.sin(Math.PI*k)*.7;q.x+=Math.sin(t*.35)*.05;q.y+=Math.sin(t*.5)*.03;C.position.copy(q);C.lookAt(l);
  key.position.set(l.x-3.6,l.y+8.2,l.z+3.4);key.target.position.set(l.x,0,l.z);rim.position.set(l.x+6,5,l.z-7);rim.target.position.copy(l);
  const op=seg(p,0,.16),fly=i=>ss(seg(p,.16+.05*(3-i),.62+.05*(3-i)));
  floors.forEach((G,i)=>{const e=fly(i),bob=Math.sin(t*.8+i)*.015*(1-e),hop=Math.sin(Math.PI*e),y0=.03+i*(.70+.26*op)+bob;                       // model -> drawings on the desk

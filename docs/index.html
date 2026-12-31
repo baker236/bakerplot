@@ -22,7 +22,7 @@ h1,h2,h3,p,ol,ul{margin:0}h1,h2{font-weight:900;line-height:1.18;text-wrap:balan
 </head>
 <body id="top">
 <style>
-main{position:relative}.film{position:absolute;inset:0}#film{position:sticky;top:0;width:100%;height:100vh;display:block}
+main{position:relative}.film{position:absolute;inset:0}.poster{position:absolute;top:0;width:100%;height:100vh;object-fit:cover}.flat #film{display:none}.flat [data-shot]:not(:first-of-type){min-height:46vh}.flat [data-shot]:not(:first-of-type) .tx{height:46vh;justify-content:center;padding-bottom:0;background:none}#film{position:sticky;top:0;width:100%;height:100vh;display:block}
 .top{position:fixed;inset:0 0 auto;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:14px 24px;pointer-events:none}.top{background:linear-gradient(#0f0d0c 45%,transparent);padding-bottom:26px!important}.top>*{pointer-events:auto}.top b{font-weight:900;font-size:21px}#install{scroll-margin-top:0}
 [data-shot]{min-height:140vh;position:relative}[data-shot]:first-of-type{min-height:110vh}[data-shot]:last-child{min-height:220vh}
 .tx{position:sticky;top:0;height:100vh;height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;width:min(1180px,100%);margin:auto;padding:0 24px}
@@ -33,7 +33,7 @@ main{position:relative}.film{position:absolute;inset:0}#film{position:sticky;top
 @media(max-aspect-ratio:1/1){.tx{justify-content:flex-end;padding-bottom:9svh;background:linear-gradient(transparent 52%,rgba(15,13,12,.86) 76%)}.tx>*{max-width:100%}.tx p{font-size:18px;margin-top:10px}.tx .btn{width:100%;margin-top:18px}.two{width:100%}}
 </style>
 <div class="top"><b><bdi>Baker Plot</bdi></b></div>
-<main id="shots"><div class="film"><canvas id="film" aria-hidden="true"></canvas></div>
+<main id="shots"><div class="film"><picture><source media="(max-aspect-ratio:1/1)" srcset="hero-tall.jpg"><img class="poster" src="hero-wide.jpg" alt=""></picture><canvas id="film" aria-hidden="true"></canvas></div>
 <section data-shot="0"><div class="tx"><h1>اطبع كل مخططاتك مرة وحدة</h1><p>أداة تشتغل جوّا الأوتوكاد، وتجربتها مجانية.</p><div class="two"><a class="btn" href="https://github.com/baker236/bakerplot/raw/main/BakerPlot_Setup.zip">نزّل الأداة</a><button class="btn w cp" type="button">انسخ رابط التنزيل</button></div><a class="hint" id="hint" href="#install">طريقة التنصيب<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 4v15m-7-7 7 7 7-7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div></section>
 <section data-shot="2"><div class="tx"><h2>اكتب <bdi>BP</bdi> وحددهن سوة</h2><p>كل النوافذ اللي تريدها، بأمر واحد.</p></div></section>
 <section data-shot="5"><div class="tx"><h2>ويطلعن بملف <bdi>PDF</bdi> واحد</h2><p>الدمج من <bdi>Pro</bdi> وفوگ. وبالمجاني، كل نافذة بملف.</p></div></section>
@@ -70,11 +70,11 @@ main{position:relative}.film{position:absolute;inset:0}#film{position:sticky;top
 <section class="go"><div class="in"><h2>للاستفسار أو الدعم</h2><p>واتساب</p><div class="two"><a class="btn" href="https://wa.me/9647705820845?text=%D9%87%D9%84%D8%A7%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A3%D8%AC%D8%B1%D8%A8%20Baker%20Plot"><bdi dir="ltr">+964 770 582 0845</bdi></a></div></div></section>
 <style>
 #up{position:fixed;z-index:6;inset-inline-start:18px;bottom:18px;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:var(--ink);color:#1d0d02;box-shadow:0 6px 24px rgba(0,0,0,.45);transition:opacity .25s,transform .35s cubic-bezier(.16,1,.3,1),visibility .25s}
-.live #up:not(.on){opacity:0;visibility:hidden;transform:translateY(24px) scale(.8)}
+#up:not(.on){opacity:0;visibility:hidden;transform:translateY(24px) scale(.8)}
 </style>
 <a id="up" href="#top" aria-label="ارجع للبداية"><svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path d="M12 20V5m-7 7 7-7 7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
 <script type="importmap">{"imports":{"three":"./three.module.min.js"}}</script>
-<script type="module" src="./scene.js"></script>
+<script type="module">import("./scene.js").catch(()=>document.documentElement.classList.add("flat"))</script>
 <script>{
 const show=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');show.unobserve(e.target)}}),{threshold:.15});
 document.querySelectorAll('.up').forEach(e=>show.observe(e));

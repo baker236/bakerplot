@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Baker Plot</title>
+<meta property="og:title" content="Baker Plot">
+<meta property="og:description" content="اطبع كل مخططاتك مرة وحدة من جوّا الأوتوكاد. تنزيل وطريقة التنصيب.">
+<meta property="og:image" content="https://baker236.github.io/bakerplot/preview.jpg">
+<meta name="claude:search" content="Arabic (Iraqi) product page for Baker Plot, an AutoCAD add-on that prints many plot windows at once. A short scroll-driven 3D scene: an architectural model comes apart into drawings that get selected, plotted and bound into one PDF. Then five illustrated install steps at the bottom and a WhatsApp button; download and copy-link buttons sit at the top.">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0f0d0c;--ink:#fbf3e8;--soft:#cfc2b2;--or:#ff7a1a;--card:#1f1a17}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);color-scheme:dark;font:500 18px/1.75 Cairo,Tahoma,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ol,ul{margin:0}h1,h2{font-weight:900;line-height:1.18;text-wrap:balance}h2{font-size:clamp(34px,5vw,58px)}
+.in{max-width:1180px;margin:auto;padding:0 24px}bdi{unicode-bidi:isolate}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:8px 30px;border-radius:14px;font:900 19px/1.3 Cairo,Tahoma,sans-serif;text-decoration:none;background:var(--or);color:#1d0d02;transition:transform .2s,background .2s}.btn:hover{background:#ff9140;transform:translateY(-2px)}.btn.w{background:var(--ink)}
+:focus-visible{outline:4px solid #ffd09f;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body id="top">
+<style>
+main{position:relative}.film{position:absolute;inset:0}#film{position:sticky;top:0;width:100%;height:100vh;display:block}
+.top{position:fixed;inset:0 0 auto;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:14px 24px;pointer-events:none}.top{background:linear-gradient(#0f0d0c 45%,transparent);padding-bottom:26px!important}.top>*{pointer-events:auto}.top b{font-weight:900;font-size:21px}.ln{color:var(--ink);font-weight:700;font-size:18px;text-decoration:none;min-height:44px;display:flex;align-items:center;padding:0 6px;border-bottom:3px solid var(--or)}#install{scroll-margin-top:0}
+[data-shot]{min-height:140vh;position:relative}[data-shot]:first-of-type{min-height:110vh}[data-shot]:last-child{min-height:220vh}
+.tx{position:sticky;top:0;height:100vh;height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;width:min(1180px,100%);margin:auto;padding:0 24px}
+.tx>*{max-width:min(470px,44vw)}.tx h1{font-size:clamp(42px,6vw,76px)}.tx p{margin-top:16px;font-size:21px;color:var(--soft)}.tx .btn{margin-top:26px}
+.tx .hint{text-decoration:none;min-height:44px;display:flex;align-items:center;gap:10px;margin-top:22px;font-size:17px;font-weight:700;color:var(--ink)}.hint svg{color:var(--or);animation:dn 1.4s cubic-bezier(.3,0,.2,1) infinite}@keyframes dn{50%{transform:translateY(7px)}}
+.two{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}.two .btn{margin:0!important}
+@media(min-aspect-ratio:1/1){[data-shot]:not(:first-of-type)::before{content:'';position:absolute;inset:0;background:linear-gradient(to left,rgba(15,13,12,.85) 18%,transparent 52%);-webkit-mask:linear-gradient(transparent,#000 45vh,#000 calc(100% - 45vh),transparent);mask:linear-gradient(transparent,#000 45vh,#000 calc(100% - 45vh),transparent)}}
+@media(max-aspect-ratio:1/1){.tx{justify-content:flex-end;padding-bottom:9svh;background:linear-gradient(transparent 52%,rgba(15,13,12,.86) 76%)}.tx>*{max-width:100%}.tx p{font-size:18px;margin-top:10px}.tx .btn{width:100%;margin-top:18px}.two{width:100%}}
+</style>
+<div class="top"><b><bdi>Baker Plot</bdi></b><a class="ln" href="#install">التنصيب</a></div>
+<main id="shots"><div class="film"><canvas id="film" aria-hidden="true"></canvas></div>
+<section data-shot="0"><div class="tx"><h1>اطبع كل مخططاتك مرة وحدة</h1><p>أداة تشتغل جوّا الأوتوكاد، وتجربتها مجانية.</p><div class="two"><a class="btn" href="https://github.com/baker236/bakerplot/raw/main/BakerPlot_Setup.zip">نزّل الأداة</a><button class="btn w cp" type="button">انسخ رابط التنزيل</button></div><a class="hint" id="hint" href="#install">طريقة التنصيب<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 4v15m-7-7 7 7 7-7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div></section>
+<section data-shot="2"><div class="tx"><h2>اكتب <bdi>BP</bdi> وحددهن سوة</h2><p>كل النوافذ اللي تريدها، بأمر واحد.</p></div></section>
+<section data-shot="5"><div class="tx"><h2>ويطلعن بملف <bdi>PDF</bdi> واحد</h2><p>الدمج من <bdi>Pro</bdi> وفوگ. وبالمجاني، كل نافذة بملف.</p></div></section>
+</main>
+
+<style>
+.solid{background:var(--bg);position:relative;padding-block:96px}.solid h2{margin-bottom:34px}
+.st{list-style:none;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:16px}.st li{background:var(--card);border-radius:20px;overflow:hidden}.st div{padding:16px 18px 22px}.st h3{font-weight:900;font-size:20px;line-height:1.4}.re{margin-top:22px;color:var(--soft);font-size:16px}.st p{color:var(--soft);font-size:16px}.st svg{display:block;width:100%;height:auto;background:#2b211b}.st text{font-family:Cairo,Tahoma,sans-serif;font-weight:700}
+.up{opacity:1}.live .up:not(.on){opacity:0;transform:translateY(46px) scale(.96)}.live .up{transition:opacity .5s,transform .7s cubic-bezier(.16,1,.3,1);transition-delay:calc(var(--i,0)*80ms)}
+@media(max-width:980px){.st{grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}.solid{padding-block:64px}}
+</style>
+<section class="solid" id="install"><div class="in"><h2 class="up">التنصيب بـ5 خطوات</h2><ol class="st">
+<li class="up"><svg viewBox="0 0 320 170" aria-hidden="true"><path d="M110 50h40l10 12h50v66H110z" fill="#ffc46b"/><path d="M155 62v66M149 70h12M149 82h12M149 94h12" stroke="#5a3a10" stroke-width="5"/></svg><div><h3>نزّل وفك الضغط</h3><p>كلك يمين على الملف، واختار <bdi>Extract All</bdi>.</p></div></li>
+<li class="up" style="--i:1"><svg viewBox="0 0 320 170" aria-hidden="true"><rect x="60" y="38" width="200" height="94" rx="10" fill="#fbf3e8"/><rect x="74" y="66" width="172" height="38" rx="6" fill="#ff7a1a"/><text x="160" y="91" font-size="17" text-anchor="middle" fill="#1d0d02" direction="ltr">Install.bat</text><path d="M226 96l6 26 7-9 11-1z" fill="#1d0d02" stroke="#fff" stroke-width="2"/></svg><div><h3>شغّل <bdi>Install.bat</bdi></h3><p>سد الأوتوكاد أول، وبعدها دبل كلك على الملف.</p></div></li>
+<li class="up" style="--i:2"><svg viewBox="0 0 320 170" aria-hidden="true"><rect x="40" y="34" width="240" height="102" rx="10" fill="#fbf3e8"/><path d="M58 58h150M58 74h110" stroke="#d9cbb9" stroke-width="8"/><rect x="58" y="94" width="116" height="30" rx="6" fill="#ff7a1a"/><text x="116" y="115" font-size="15" text-anchor="middle" fill="#1d0d02" direction="ltr">Always Load</text><rect x="186" y="94" width="78" height="30" rx="6" fill="#d9cbb9"/></svg><div><h3>افتح الأوتوكاد</h3><p>إذا سألك، اختار <bdi>Always Load</bdi>.</p></div></li>
+<li class="up" style="--i:3"><svg viewBox="0 0 320 170" aria-hidden="true"><path d="M70 28h40v72H70zM140 28h40v72h-40zM210 28h40v72h-40zM70 54h24M140 68h40M226 28v36" fill="none" stroke="#cfc2b2" stroke-width="4"/><rect x="40" y="114" width="240" height="34" rx="6" fill="#fbf3e8"/><text x="54" y="138" font-size="18" fill="#1d0d02" direction="ltr">Command: BP</text></svg><div><h3>اكتب <bdi>BP</bdi></h3><p>ودوس <bdi>Enter</bdi>.</p></div></li>
+<li class="up" style="--i:4"><svg viewBox="0 0 320 170" aria-hidden="true"><path d="M46 38h50v80H46zM112 38h50v80h-50zM178 38h50v80h-50z" fill="none" stroke="#ff7a1a" stroke-width="6"/><path d="M242 78h18m-8-9 9 9-9 9" stroke="#fbf3e8" stroke-width="5" fill="none"/><path d="M270 54h34v48h-34z" fill="#fbf3e8"/><text x="287" y="83" font-size="13" text-anchor="middle" fill="#1d0d02" direction="ltr">PDF</text></svg><div><h3>حدد واطبع</h3><p>حدد نوافذك، واختار طابعة أو <bdi>PDF</bdi>.</p></div></li>
+</ol><p class="re">أوتوكاد 2015 وفوگ، ويندوز 64 بت. ما تشتغل على الماك ولا <bdi>AutoCAD LT</bdi>.</p></div></section>
+
+<style>
+.go{background:var(--or);color:#1d0d02;text-align:center;padding-block:72px;position:relative}.go p{margin-top:10px;font-weight:700}.go .two{justify-content:center}.go .btn{background:#1d0d02;color:var(--ink)}.go .btn.w{background:var(--ink);color:#1d0d02}footer{margin-top:40px;font-size:16px}footer a{color:inherit;font-weight:700}
+</style>
+<section class="go"><div class="in"><h2>للاستفسار أو الدعم</h2><p>واتساب</p><div class="two"><a class="btn" href="https://wa.me/9647705820845?text=%D9%87%D9%84%D8%A7%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A3%D8%AC%D8%B1%D8%A8%20Baker%20Plot"><bdi dir="ltr">+964 770 582 0845</bdi></a></div></div></section>
+<style>
+#up{position:fixed;z-index:6;inset-inline-start:18px;bottom:18px;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:var(--ink);color:#1d0d02;box-shadow:0 6px 24px rgba(0,0,0,.45);transition:opacity .25s,transform .35s cubic-bezier(.16,1,.3,1),visibility .25s}
+.live #up:not(.on){opacity:0;visibility:hidden;transform:translateY(24px) scale(.8)}
+</style>
+<a id="up" href="#top" aria-label="ارجع للبداية"><svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path d="M12 20V5m-7 7 7-7 7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+<script type="importmap">{"imports":{"three":"./three.module.min.js"}}</script>
+<script type="module" src="./scene.js"></script>
+<script>{
+const show=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');show.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.up').forEach(e=>show.observe(e));
+const up=document.getElementById('up'),ins=document.getElementById('install'),chk=()=>up.classList.toggle('on',ins.getBoundingClientRect().top<innerHeight*.6);addEventListener('scroll',chk,{passive:true});chk();
+for(const[q,f]of[['a[href="#install"]',()=>ins.offsetTop],['#up',()=>0]])document.querySelectorAll(q).forEach(a=>a.addEventListener('click',e=>{e.preventDefault();scrollTo({top:f(),behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}));
+document.querySelectorAll('a[href$=".zip"]').forEach(a=>a.addEventListener('click',()=>{document.getElementById('hint').firstChild.data='بدا التنزيل. هسة شوف طريقة التنصيب'}));
+document.querySelectorAll('.cp').forEach(b=>b.addEventListener('click',async()=>{const t='https://github.com/baker236/bakerplot/raw/main/BakerPlot_Setup.zip';let ok=true;try{await navigator.clipboard.writeText(t)}catch(e){ok=false}
+if(!ok){const a=document.createElement('textarea');a.value=t;a.style.cssText='position:fixed;opacity:0';document.body.append(a);a.select();ok=document.execCommand('copy');a.remove()}b.textContent=ok?'انتسخ الرابط':'ما انتسخ، دوس تنزيل';setTimeout(()=>b.textContent='انسخ رابط التنزيل',2500)}));
+}</script>
+</body></html>
